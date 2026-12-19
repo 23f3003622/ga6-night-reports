@@ -1,0 +1,6 @@
+1. Open GA6 Q2 and follow the visible Open your chart link in the signed-in browser.
+2. Read the assignment ID and visible chart labels. Capture a chart screenshot.
+3. Hover over visible chart marks and sweep the plotting area. Record rendered tooltip text when it changes.
+4. Provide the chart pixels and rendered text to gemini-3.5-flash-lite; map exact date codes to whole-dollar integers. Prefer tooltip values over visual axis estimates. Omit unreadable values instead of inventing them.
+5. Validate the assignment ID against visible chart text and serialize assignment and values to report.json.
+6. Commit report.json, README.md and extract.txt together, then submit the commit-pinned report.json link.
